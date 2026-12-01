@@ -3,9 +3,6 @@
 [![English](https://img.shields.io/badge/English-555555?style=for-the-badge)](README.md)
 [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0078D4?style=for-the-badge)](README_RU.md)
 
-![Версия](https://img.shields.io/badge/version-1.3.1-blue)
-![Платформа](https://img.shields.io/badge/platform-Windows-blue)
-
 Отпразднуйте 20-летие Garry's Mod с оригинальной юбилейной анимацией в качестве заставки при запуске. Пока воспроизводится видео, игра загружается в фоновом режиме, обеспечивая плавный переход в главное меню.
 
 ## 🎬 Видеодемонстрация
