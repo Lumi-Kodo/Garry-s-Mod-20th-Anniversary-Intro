@@ -1,12 +1,12 @@
 # Garry's Mod — 20th Anniversary Intro
 
-![Version](https://img.shields.io/badge/Version-1.3.1-blue)
-![Platform](https://img.shields.io/badge/Platform-Windows-blue)
-![Game](https://img.shields.io/badge/Game-Garry's%20Mod-orange)
+[![English](https://img.shields.io/badge/English-0078D4?style=for-the-badge)](README.md)
+[![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-555555?style=for-the-badge)](README_RU.md)
 
-Celebrate 20 years of Garry's Mod with a custom startup intro inspired by the official anniversary video.
+![Version](https://img.shields.io/badge/version-1.3.1-blue)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
 
-The intro plays immediately after launching the game through Steam, while Garry's Mod loads in the background, creating a seamless transition to the main menu.
+Celebrate 20 years of Garry's Mod with the original anniversary animation as a custom startup intro. The video plays while the game loads in the background, allowing a seamless transition to the main menu.
 
 ## 🎬 Video demonstration
 
@@ -14,31 +14,26 @@ The intro plays immediately after launching the game through Steam, while Garry'
 
 ## ✨ Features
 
-- Original 20th Anniversary animation and sound.
-- Full HD resolution at 60 FPS.
-- Background game loading.
-- Seamless transition to the main menu.
-- Standard Steam launch support.
-- Lightweight and standalone.
-- English and Russian installer.
-- No modifications to game binaries.
+- Original anniversary video and sound in 1080p at 60 FPS.
+- Parallel game loading and smooth transition to the main menu.
+- Launch directly from Steam using the standard Play button.
+- Lightweight, standalone launcher with an English and Russian installer.
+- No changes to the game's EXE or DLL files.
 
 ## 📦 Installation
 
-1. Download the latest release.
-2. Extract the archive and run `Install.cmd`.
+1. Download the [latest release](../../releases/latest) and extract the archive.
+2. Close Garry's Mod and run `Install.cmd`.
 3. Open **Steam → Garry's Mod → Properties → General → Launch Options**.
-4. Paste the automatically copied launch option.
-5. Launch the game and enjoy!
+4. Paste the automatically copied launch option (`Ctrl+V`). Keep any existing game arguments after `%command%`.
+5. Click **Play**.
 
 ## 🗑️ Uninstallation
 
-Follow the instructions provided by `Uninstall.cmd`.
+Run `Uninstall.cmd` and follow its instructions. Remove the intro launcher from Steam launch options, keeping any original game arguments.
 
 ## ❤️ Credits
 
-Created as a tribute to Garry's Mod, Facepunch Studios, and its incredible community.
-
-All original video and audio assets belong to their respective owners. This is an unofficial fan-made project.
+A fan-made tribute to Garry's Mod, Facepunch Studios and the community. All original video and audio assets belong to their respective owners. This project is unofficial and requires a one-time manual installation; it is not a standard Workshop addon.
 
 **Happy 20th Anniversary, Garry's Mod!**
