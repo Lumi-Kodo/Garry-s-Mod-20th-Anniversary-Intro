@@ -3,9 +3,6 @@
 [![English](https://img.shields.io/badge/English-0078D4?style=for-the-badge)](README.md)
 [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-555555?style=for-the-badge)](README_RU.md)
 
-![Version](https://img.shields.io/badge/version-1.3.1-blue)
-![Platform](https://img.shields.io/badge/platform-Windows-blue)
-
 Celebrate 20 years of Garry's Mod with the original anniversary animation as a custom startup intro. The video plays while the game loads in the background, allowing a seamless transition to the main menu.
 
 ## 🎬 Video demonstration
